@@ -1,8 +1,0 @@
-*
-!Dockerfile
-!package.json
-!package-lock.json
-!index.html
-!*.jsx
-!*.js
-!*.css

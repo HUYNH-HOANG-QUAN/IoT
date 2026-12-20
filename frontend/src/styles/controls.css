@@ -1,0 +1,163 @@
+.workspace {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 20px;
+  align-items: start;
+}
+.workspace .hero {
+  grid-area: auto;
+  min-height: 350px;
+}
+.workspace .fan,
+.summary .fan {
+  height: 96%;
+}
+.summary .hero {
+  justify-content: center;
+  min-height: 280px;
+}
+.reading {
+  font-size: 44px;
+  color: var(--green);
+  font-weight: 600;
+  margin: 5px 0 24px;
+}
+.times,
+.pair {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 18px 0;
+}
+.times strong {
+  font-size: 19px;
+}
+.times svg:first-child {
+  color: #ef903b;
+}
+.times svg:nth-child(3) {
+  margin-left: auto;
+  color: #428cee;
+}
+.panel {
+  width: 100%;
+  max-height: none;
+  padding: 25px;
+  gap: 20px;
+}
+.panel small {
+  line-height: 1.6;
+}
+section + .panel {
+  margin-top: 16px;
+}
+.pair {
+  margin: 12px 0 0;
+}
+.pair label {
+  flex: 1;
+  min-width: 0;
+}
+.timer {
+  max-width: 680px;
+  margin: auto;
+}
+.feedback {
+  position: fixed;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #183938;
+  color: white;
+  padding: 14px 20px;
+  border-radius: 14px;
+  z-index: 5;
+}
+@media (max-width: 940px) {
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+  nav button:last-child {
+    position: static;
+    height: 100%;
+  }
+  nav button {
+    padding: 9px 6px;
+    gap: 5px;
+    font-size: 13px;
+  }
+  nav strong {
+    font-size: 19px;
+  }
+}
+@media (max-width: 740px) {
+  nav {
+    flex-wrap: wrap;
+    height: auto;
+    padding-top: 10px;
+  }
+  nav strong {
+    width: 100%;
+  }
+  nav button,
+  nav button:last-child {
+    flex: 1;
+    height: 46px;
+    padding: 0;
+    font-size: 12px;
+    white-space: nowrap;
+  }
+  .summary .hero {
+    min-height: 255px;
+  }
+}
+@media (max-width: 470px) {
+  nav button {
+    flex-direction: column;
+    height: 60px !important;
+  }
+  .times {
+    gap: 5px;
+  }
+  .times strong {
+    font-size: 15px;
+  }
+  .summary .controls h2 {
+    font-size: 17px;
+  }
+  .panel {
+    padding: 16px;
+  }
+}
+
+.powerControl {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 15px 0 24px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.powerControl .toggle {
+  margin: 0;
+  flex-shrink: 0;
+}
+.speedHint {
+  display: block;
+  margin-top: 10px;
+  color: #436561;
+  font-weight: 400;
+  line-height: 1.55;
+}
+@media (max-width: 520px) {
+  .speedHint {
+    font-size: 11px;
+  }
+  .powerControl {
+    gap: 7px;
+  }
+  .powerControl .toggle {
+    width: 52px;
+    height: 30px;
+  }
+}
