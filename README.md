@@ -2,14 +2,18 @@
 
 Ứng dụng web điều khiển quạt từ xa và theo dõi nhiệt độ, độ ẩm qua giao diện và chatbot.
 
+## Hướng dẫn chạy trên máy cá nhân
+
+Cài và mở Docker Desktop ở chế độ Linux containers. Lần đầu chạy cần Internet để tải các gói. Bạn không cần cài Node.js.
+
+### 1. Tải mã nguồn
+
 ```sh
 git clone https://github.com/HUYNH-HOANG-QUAN/IoT.git
 cd IoT
 ```
 
-## Chạy sau khi clone
-
-Cài Docker Desktop, dùng Linux containers và mở Docker Desktop. Lần đầu cần Internet để Docker tải các gói. Máy không cần cài Node.js.
+### 2. Khởi động ứng dụng
 
 Mở thư mục `IoT` vừa clone và chọn một trong hai cách sau.
 
