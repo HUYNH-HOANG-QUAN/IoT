@@ -11,9 +11,12 @@ cd IoT
 
 Cài Docker Desktop, dùng Linux containers và mở Docker Desktop. Lần đầu cần Internet để Docker tải các gói. Máy không cần cài Node.js.
 
-1. Clone kho Git và mở thư mục chứa `docker-compose.yml`.
-2. Mở `docker-compose.yml` trong IDE hỗ trợ Docker Compose và bấm **Run All Services**. Trên Windows có thể nhấp đúp **run.bat** để tự build, chờ dịch vụ sẵn sàng và mở trình duyệt.
-3. Truy cập [FanFlow](http://localhost:8080).
+Mở thư mục `IoT` vừa clone và chọn một trong hai cách sau.
+
+- **Windows** — Nhấp đúp **`run.bat`** để tự chạy ứng dụng và mở trình duyệt.
+- **IDE hỗ trợ Docker Compose** — Mở **`docker-compose.yml`** rồi nhấn **Run All Services**.
+
+Truy cập **[localhost:8080](http://localhost:8080)**.
 
 Nếu IDE không có nút chạy, dùng lệnh sau trong thư mục dự án. Chạy lại lệnh này sau khi cập nhật mã nguồn.
 
