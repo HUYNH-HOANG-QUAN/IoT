@@ -1,4 +1,11 @@
-# FanFlow
+# FanFlow · IoT
+
+Ứng dụng web điều khiển quạt từ xa và theo dõi nhiệt độ, độ ẩm qua giao diện và chatbot.
+
+```sh
+git clone https://github.com/HUYNH-HOANG-QUAN/IoT.git
+cd IoT
+```
 
 ## Chạy sau khi clone
 
@@ -47,6 +54,7 @@ Chọn Hữu ích hoặc Chưa hữu ích dưới từng câu trả lời, nhấ
 - Giải thích vì sao quạt chạy hoặc dừng dựa trên nguồn điều khiển, số đo, ngưỡng và sự kiện gần nhất.
 - Cho phép đặt, sửa, hủy từng lịch qua chat với bản xem trước và xác nhận.
 - Kết nối dịch vụ phản hồi, hiển thị mã theo dõi sau khi máy chủ xác nhận.
+
 
 
 
